@@ -1,0 +1,107 @@
+@import url('https://googleapis.com');
+
+.nb-page-wrapper {
+  min-height: 75vh;
+  padding: 2.5em;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: "Anonymous Pro", monospace;
+  background-color: rgb(25, 25, 25);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.nb-countdown {
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.nb-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10vh;
+  padding: 40px 0;
+}
+
+.nb-text-block {
+  font-size: clamp(1.4rem, 2.6vw, 2.5rem);
+  line-height: 1.4;
+  white-space: pre-wrap; /* Ermöglicht echte mehrzeilige Typewriter-Umbrüche */
+  min-height: 3.5em;
+}
+
+/* Cursor leuchtet durchgehend beim Tippen und blinkt erst im Ruhezustand */
+.nb-cursor {
+  display: inline-block;
+  margin-left: 2px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.nb-cursor-idle {
+  animation: nb-blink 700ms steps(2, start) infinite;
+}
+
+@keyframes nb-blink {
+  to {
+    opacity: 0;
+  }
+}
+
+.nb-extra-line {
+  margin-top: 12px;
+  color: #ff6b6b;
+  animation: nb-pop 0.25s ease-out;
+}
+
+@keyframes nb-pop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nb-unmute-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: min(460px, 80%);
+  min-height: 75px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 40px;
+  font-family: inherit;
+  font-size: clamp(1.2rem, 2vw, 2rem);
+  background-color: antiquewhite;
+  color: #111;
+  cursor: pointer;
+  animation: nb-fade-in 0.4s ease-out;
+  transition: transform 0.15s ease;
+}
+
+.nb-unmute-btn:hover {
+  transform: scale(1.03);
+}
+
+@keyframes nb-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
