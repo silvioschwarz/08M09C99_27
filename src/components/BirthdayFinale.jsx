@@ -50,7 +50,7 @@ export default function BirthdayFinale() {
             <div className="txtaudio">
               <h2>Music by Fluffy Spruce and LatentSpace</h2>
               <p>
-                <a href="../assets/audio/8M9C99S_27.mp3" download="8M9C99S_27.mp3">
+                <a href={`${baseUrl}audio/8M9C99S_27.mp3`} download="8M9C99S_27.mp3">
                   Download YOUR Audio!
                 </a>
               </p>
